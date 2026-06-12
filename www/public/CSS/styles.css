@@ -1,0 +1,95 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #eaffb4;
+}
+
+/* Form container styling */
+form {
+    background: white;
+    padding: 1.25em;
+    border-radius: 0.5em;
+    box-shadow: 0px 0px 0.625em rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    width: 23em;
+}
+
+/* Form inputs */
+input {
+    margin: 0.625em 0;
+    padding: 0.625em;
+    border: 0.0625em solid #ccc;
+    border-radius: 0.3125em;
+}
+
+/* Submit button */
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 0.625em;
+    border-radius: 0.3125em;
+    cursor: pointer;
+    margin-top: 0.625em;
+}
+
+/* Hover effect for button */
+button:hover {
+    background-color: #218838;
+}
+
+/* Error container */
+.error-container {
+    background-color: #ffcccc;
+    border: 1px solid #ff4d4d;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Error list styling */
+ul {
+    padding-left: 20px;
+    list-style-type: none;
+    margin: 0;
+}
+
+ul li {
+    color: #ff4d4d;
+    font-size: 0.9em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Styling for the link */
+form p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+form p a {
+    color: #12a11c;
+    text-decoration: none;
+}
+
+form p a:hover {
+    text-decoration: underline;
+    color: #0f8722;
+}

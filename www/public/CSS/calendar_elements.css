@@ -1,0 +1,25 @@
+.logout-container {
+    margin-top: 20px;
+    text-align: right;
+}
+
+.logout-btn {
+    background-color: #f44336; /* Red color for logout */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.logout-btn:hover {
+    background-color: #d32f2f; /* Darker red on hover */
+}
+
+.holiday {
+    background-color: #d0ff00;
+    color: white;
+    border-radius: 3px;
+    padding: 2px 5px;
+}
